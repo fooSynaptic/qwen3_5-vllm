@@ -1,4 +1,4 @@
-# adapter-merger
+# peft-adapter-merger
 
 Offline tool to **merge PEFT LoRA** (and other mergeable adapters) into the base model and export a standard dense Hugging Face checkpoint. Serve that checkpoint with any inference stack as a normal model.
 
