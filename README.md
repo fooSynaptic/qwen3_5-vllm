@@ -79,3 +79,9 @@ scripts/merge_and_serve.sh       # merge then call installed vllm (optional)
 requirements.txt                 # merge deps
 requirements-serve.txt           # third-party serve deps (declaration only)
 ```
+
+---
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE).
