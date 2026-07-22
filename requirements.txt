@@ -1,0 +1,7 @@
+# Merge-time dependencies (no vLLM required for merging)
+torch
+transformers
+peft
+accelerate
+safetensors
+huggingface_hub
